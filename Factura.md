@@ -25,8 +25,8 @@ El timbrado requiere que se envíen los datos del emisor, el receptor y los prod
 
 | Propiedad            | Descripción                                                                                                                                                                                                                                                             |
 | ----------           | --------------------------------------                                                                                                                                                                                                                                  |
-| `emisor`             | __*Object*__ ([ver Obj Emisor](#markdown-header-obj-emisor))                                                                                                                                                                                                            |
-| `receptor`           | __*Object*__ ([ver Obj Receptor](#markdown-header-obj-receptor))                                                                                                                                                                                                        |
+| `emisor`             | __*Object*__ ([ver Obj Emisor](#obj-emisor))                                                                                                                                                                                                            |
+| `receptor`           | __*Object*__ ([ver Obj Receptor](#obj-receptor))                                                                                                                                                                                                        |
 | `serie`              | __*String*__ Es el número de serie que utiliza el contribuyente para control interno de su información. Este campo acepta de 1 hasta 25 caracteres alfanuméricos.                                                                                                       |
 | `folio`              | __*Number*__ Es el folio de control interno que asigna el contribuyente al comprobante, puede conformarse desde 1 hasta 40 caracteres alfanuméricos.                                                                                                                    |
 | `fecha`              | __*datetime*__ Es la fecha y hora de expedición del comprobante fiscal. Se expresa en la forma AAAA-MM-DDThh:mm:ss y debe corresponder con la hora local donde se expide el comprobante                                                                                 |
@@ -41,12 +41,12 @@ El timbrado requiere que se envíen los datos del emisor, el receptor y los prod
 | `noCertificado`      | __*String*__ Es el número que identifica al certificado de sello digital del emisor, el cual lo incluye en el comprobante fiscal el sistema que utiliza el contribuyente para la emisión                                                                                |
 | `totalImporte`       | __*Number*__ Total antes de impuestos                                                                                                                                                                                                                                   |
 | `descuento`          | __*Number*__ Descuento aplicado                                                                                                                                                                                                                                         |
-| `trasladosImporte`   | __*Object*__ ([ver Obj trasladosImporte](#markdown-header-obj-trasladosimporte))                                                                                                                                                                                        |
-| `retencionesImporte` | __*Object*__ ([ver Obj retencionesImporte](#markdown-header-obj-retencionesimporte))                                                                                                                                                                                    |
+| `trasladosImporte`   | __*Object*__ ([ver Obj trasladosImporte](#obj-trasladosimporte))                                                                                                                                                                                        |
+| `retencionesImporte` | __*Object*__ ([ver Obj retencionesImporte](#obj-retencionesimporte))                                                                                                                                                                                    |
 | `total`              | __*Number*__ Es la suma del subtotal, menos los descuentos aplicables, más las contribuciones recibidas menos los impuestos retenidos federales o locales. No se permiten valores negativos                                                                             |
-| `exportacion`        | __*String*__ Clave que indica si la factura es exportación ([ver lista exportacion](#markdown-header-lista-exportacion))                                                                                                                                                |
-| `productos`          | __*Object*__ ([ver Obj productos](#markdown-header-obj-productos))                                                                                                                                                                                                      |
-| `informacionGlobal`  | __*Object*__ Se especifica cuando son ventas a publico en general ([ver Obj informacionGlobal](#markdown-header-obj-informacionglobal))                                                                                                                                                                                      |
+| `exportacion`        | __*String*__ Clave que indica si la factura es exportación ([ver lista exportacion](#lista-exportacion))                                                                                                                                                |
+| `productos`          | __*Object*__ ([ver Obj productos](#obj-productos))                                                                                                                                                                                                      |
+| `informacionGlobal`  | __*Object*__ Se especifica cuando son ventas a publico en general ([ver Obj informacionGlobal](#obj-informacionglobal))                                                                                                                                                                                      |
 
 ---
 
@@ -132,7 +132,7 @@ El timbrado requiere que se envíen los datos del emisor, el receptor y los prod
 | `trasladoIva`             | __*String*__ Importe del traslado Iva      |
 | `trasladoIvaPorcent`      | __*String*__ Valor porcentual de Iva       |
 | `valorUnitario`           | __*String*__ En este campo se debe registrar el valor o precio unitario del bien o servicio por cada concepto, el cual puede contener de cero hasta seis decimales                                    |
-| `objetoImp`          | __*String*__ Clave para indicar el tipo de impuestos ([ver lista objetoImp](#markdown-header-lista-objetoimp)) |
+| `objetoImp`          | __*String*__ Clave para indicar el tipo de impuestos ([ver lista objetoImp](#lista-objetoimp)) |
 
 ### Ejemplo de petición
 
@@ -290,8 +290,8 @@ Si necesitas agregar más impuestos, puedes agregar los siguientes objetos a la 
 
 | Propiedad      | Descripción                                                                                                                                         |
 | ----------     | ------------                                                                                                                                        |
-| `periodicidad` | __*String*__ Frecuencia con que se genera las ventas a publico en general ([ver Lista informacionGlobal](#markdown-header-lista-informacionglobal)) |
-| `meses`        | __*String*__ Mes en el que corresponde la venta a publico en general ([ver Lista informacionGlobal](#markdown-header-lista-informacionglobal))      |
+| `periodicidad` | __*String*__ Frecuencia con que se genera las ventas a publico en general ([ver Lista informacionGlobal](#lista-informacionglobal)) |
+| `meses`        | __*String*__ Mes en el que corresponde la venta a publico en general ([ver Lista informacionGlobal](#lista-informacionglobal))      |
 | `anio`         | __*Number*__ Año que corresponde la venta a publico en general                                                                                      |
 
 ---
