@@ -1,4 +1,4 @@
-[Atrás ←](/kubox/Timbre4.0)
+[Atrás ←](/garotec/kubox/wiki/Timbre4.0)
 
 ## Cancelar Factura
 Una vez que se tienen las facturas timbradas, se pueden cancelar.
@@ -24,7 +24,7 @@ Para realizar cualquier petición es necesario enviar el token en las cabeceras,
 | `cer`              | __*String*__ Certificado .pem en base64 |
 | `key`              | __*String*__ Key .pem en base64 |
 | `uuids`            | __*String*__ UUID del CFDI a cancelar |
-| `motivo`           | __*String*__ Clave del motivo de la cancelación ([Listado](#markdown-header-listado-motivo)) |
+| `motivo`           | __*String*__ Clave del motivo de la cancelación ([Listado](#listado-motivo)) |
 | `folioSustitucion` | __*String*__ Si la clave del motivo es 01, se indica el UUID con el que se sustituye la cancelación |
 
 
