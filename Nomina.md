@@ -1,4 +1,4 @@
-[Atrás ←](/kubox/Timbre4.0)
+[Atrás ←](/garotec/kubox/wiki/Timbre4.0)
 
 ## Nomina
 El timbrado permite enviar los datos del emisor y los trabajadores, responde  un objeto JSON con la información de los timbres, siempre debe llevar el token en las cabeceras de la petición.
@@ -34,7 +34,7 @@ El timbrado requiere que se envíen los datos del emisor y los conceptos del com
 
 | Propiedad                 | Descripción                                   |
 | ----------                |--------------------------------------         |
-| `emisor`                  | __*Object*__ ([ver Obj Emisor](#markdown-header-obj-emisor))                 |
+| `emisor`                  | __*Object*__ ([ver Obj Emisor](#obj-emisor))                 |
 | `fechaInicialPago`        | __*Date*__ Fecha de inicio del periodo que se esta pagando en la nomina                 |
 | `fechaFinalPago`          | __*Date*__ Fecha de fin del periodo que se esta pagando en la nomina                 |
 | `fechaPago`               | __*Date*__ Fecha en el que se realizo el pago de la nomina                 |
@@ -43,7 +43,7 @@ El timbrado requiere que se envíen los datos del emisor y los conceptos del com
 | `registroPatronal`        | __*String*__ Numero de registro patronal del IMSS                 |
 | `tipoNomina`              | __*String*__ Código del tipo de nomina a timbrar (c_TipoNomina)
 | `origenRecurso`           | __*String*__ Clave para indicar el origen de los recursos con los que se paga la nomina (c_OrigenRecurso)                 |
-| `data`                    | __*Array:Trabajador*__ ([Ver Obj Trabajador](#markdown-header-obj-trabajador))                                        |
+| `data`                    | __*Array:Trabajador*__ ([Ver Obj Trabajador](#obj-trabajador))                                        |
 
 ---
 
