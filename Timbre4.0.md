@@ -24,7 +24,7 @@ Con la api puedes timbrar, obtener una factura timbrada o cancelar, selecciona l
 * [Autenticación](/garotec/kubox/wiki/Token)
 * [CSD](/garotec/kubox/wiki/CSD)
 * [Factura](/garotec/kubox/wiki/Factura)
-<!-- * [Factura XML](/garotec/kubox/wiki/Factura_XML) -->
 * [Nomina](/garotec/kubox/wiki/Nomina)
 * [Obtener Factura](/garotec/kubox/wiki/Obtener)
 * [Cancelar](/garotec/kubox/wiki/Cancelar)
+<!-- * [Factura XML](/garotec/kubox/wiki/Factura_XML) -->
